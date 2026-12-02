@@ -1,0 +1,56 @@
+{
+  "id": 106,
+  "name": "Altyn Gallery",
+  "ticker": "ALTY",
+  "category": "NFT",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 3.36,
+  "estReward": 380,
+  "dropChance": 43,
+  "fundingM": 15,
+  "deadline": "2027-02-10",
+  "startedAt": "2026-11-03",
+  "kycRequired": false,
+  "followers": 856000,
+  "description": "Altyn Gallery is an NFT marketplace on Base with zero listing fees for early users. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Framework",
+    "Electric Capital",
+    "Coinbase Ventures",
+    "OKX Ventures"
+  ],
+  "website": "https://altyngallery.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 6,
+      "costUsd": 1.44
+    },
+    {
+      "id": "t2",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 3,
+      "costUsd": 0.6
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 3,
+      "costUsd": 0.6
+    },
+    {
+      "id": "t4",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 3,
+      "costUsd": 0.72
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 11,
+  "name": "Zenith Mint",
+  "ticker": "ZENO",
+  "category": "NFT",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 1.8,
+  "estReward": 190,
+  "dropChance": 35,
+  "fundingM": 0,
+  "deadline": "2027-07-18",
+  "startedAt": "2027-05-02",
+  "kycRequired": true,
+  "followers": 87000,
+  "description": "Zenith Mint is an NFT marketplace on Base with zero listing fees for early users. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [],
+  "website": "https://zenithmint.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 3,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t2",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 2,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 0.36
+    }
+  ]
+}

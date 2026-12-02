@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ethereum",
+    "name": "Ethereum",
+    "type": "L1",
+    "gasUsd": 4.2,
+    "color": "#627eea"
+  },
+  {
+    "id": "arbitrum",
+    "name": "Arbitrum",
+    "type": "L2",
+    "gasUsd": 0.25,
+    "color": "#28a0f0"
+  },
+  {
+    "id": "optimism",
+    "name": "Optimism",
+    "type": "L2",
+    "gasUsd": 0.2,
+    "color": "#ff0420"
+  },
+  {
+    "id": "base",
+    "name": "Base",
+    "type": "L2",
+    "gasUsd": 0.12,
+    "color": "#0052ff"
+  },
+  {
+    "id": "zksync",
+    "name": "zkSync Era",
+    "type": "L2",
+    "gasUsd": 0.3,
+    "color": "#4e529a"
+  },
+  {
+    "id": "scroll",
+    "name": "Scroll",
+    "type": "L2",
+    "gasUsd": 0.22,
+    "color": "#c58d4a"
+  },
+  {
+    "id": "linea",
+    "name": "Linea",
+    "type": "L2",
+    "gasUsd": 0.18,
+    "color": "#121212"
+  },
+  {
+    "id": "starknet",
+    "name": "Starknet",
+    "type": "L2",
+    "gasUsd": 0.35,
+    "color": "#ec796b"
+  },
+  {
+    "id": "solana",
+    "name": "Solana",
+    "type": "L1",
+    "gasUsd": 0.02,
+    "color": "#9945ff"
+  },
+  {
+    "id": "monad",
+    "name": "Monad",
+    "type": "L1",
+    "gasUsd": 0.05,
+    "color": "#836ef9"
+  },
+  {
+    "id": "berachain",
+    "name": "Berachain",
+    "type": "L1",
+    "gasUsd": 0.08,
+    "color": "#c57c2b"
+  },
+  {
+    "id": "ton",
+    "name": "TON",
+    "type": "L1",
+    "gasUsd": 0.04,
+    "color": "#0098ea"
+  }
+]

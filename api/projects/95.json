@@ -1,0 +1,53 @@
+{
+  "id": 95,
+  "name": "Tidal Keys",
+  "ticker": "TIDF",
+  "category": "Wallet",
+  "chainId": "base",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 2.04,
+  "estReward": 230,
+  "dropChance": 57,
+  "fundingM": 8,
+  "deadline": "2027-01-01",
+  "startedAt": "2026-05-23",
+  "kycRequired": false,
+  "followers": 366000,
+  "description": "Tidal Keys is a smart wallet for Base with gasless transactions and social recovery. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Hashed"
+  ],
+  "website": "https://tidalkeys.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 2,
+      "costUsd": 0.36
+    },
+    {
+      "id": "t2",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 1,
+      "costUsd": 0.36
+    },
+    {
+      "id": "t3",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 6,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t4",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 1,
+      "costUsd": 0.6
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 12,
+  "name": "Onyx Yield",
+  "ticker": "ONYX",
+  "category": "DeFi",
+  "chainId": "scroll",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0,
+  "estReward": 180,
+  "dropChance": 19,
+  "fundingM": 0,
+  "deadline": "2027-05-30",
+  "startedAt": "2027-02-26",
+  "kycRequired": false,
+  "followers": 631000,
+  "description": "Onyx Yield is an exchange layer on Scroll that wants to make trading cheaper for small wallets. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://onyxyield.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 1,
+      "costUsd": 0
+    }
+  ]
+}

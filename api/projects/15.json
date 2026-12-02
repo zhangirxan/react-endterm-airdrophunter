@@ -1,0 +1,48 @@
+{
+  "id": 15,
+  "name": "Nomad Finance",
+  "ticker": "NOMA",
+  "category": "DeFi",
+  "chainId": "ethereum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 101.6,
+  "estReward": 300,
+  "dropChance": 64,
+  "fundingM": 8,
+  "deadline": "2027-01-07",
+  "startedAt": "2026-08-27",
+  "kycRequired": false,
+  "followers": 507000,
+  "description": "Nomad Finance is an exchange layer on Ethereum that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Hashed",
+    "Paradigm",
+    "Dragonfly"
+  ],
+  "website": "https://nomadfinance.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 3,
+      "costUsd": 25.2
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 4,
+      "costUsd": 55.4
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 21
+    }
+  ]
+}

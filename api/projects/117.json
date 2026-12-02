@@ -1,0 +1,51 @@
+{
+  "id": 117,
+  "name": "Nebula Social",
+  "ticker": "NEBX",
+  "category": "Social",
+  "chainId": "ethereum",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0,
+  "estReward": 170,
+  "dropChance": 25,
+  "fundingM": 0,
+  "deadline": "2027-03-02",
+  "startedAt": "2026-11-05",
+  "kycRequired": false,
+  "followers": 142000,
+  "description": "Nebula Social is a social network on Ethereum where posts and followers are owned by the user. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://nebulasocial.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

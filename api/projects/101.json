@@ -1,0 +1,48 @@
+{
+  "id": 101,
+  "name": "Juno Circle",
+  "ticker": "JUNK",
+  "category": "Social",
+  "chainId": "starknet",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 5.25,
+  "estReward": 100,
+  "dropChance": 41,
+  "fundingM": 3.5,
+  "deadline": "2027-07-05",
+  "startedAt": "2026-11-26",
+  "kycRequired": false,
+  "followers": 44000,
+  "description": "Juno Circle is a social network on Starknet where posts and followers are owned by the user. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Multicoin",
+    "a16z crypto"
+  ],
+  "website": "https://junocircle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 2,
+      "costUsd": 2.1
+    },
+    {
+      "id": "t2",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 3,
+      "costUsd": 1.75
+    },
+    {
+      "id": "t3",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 1,
+      "costUsd": 1.4
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 89,
+  "name": "Rune Relay",
+  "ticker": "RUNX",
+  "category": "Bridge",
+  "chainId": "monad",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0.65,
+  "estReward": 1120,
+  "dropChance": 60,
+  "fundingM": 100,
+  "deadline": "2027-03-12",
+  "startedAt": "2026-08-22",
+  "kycRequired": false,
+  "followers": 320000,
+  "description": "Rune Relay moves tokens between Monad and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "a16z crypto"
+  ],
+  "website": "https://runerelay.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.15
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.3
+    },
+    {
+      "id": "t3",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 1,
+      "costUsd": 0.2
+    }
+  ]
+}

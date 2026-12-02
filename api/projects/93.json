@@ -1,0 +1,51 @@
+{
+  "id": 93,
+  "name": "Solstice Link",
+  "ticker": "SOLL",
+  "category": "Bridge",
+  "chainId": "scroll",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 14.5,
+  "estReward": 140,
+  "dropChance": 30,
+  "fundingM": 0,
+  "deadline": "2027-04-05",
+  "startedAt": "2026-12-01",
+  "kycRequired": true,
+  "followers": 384000,
+  "description": "Solstice Link moves tokens between Scroll and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [],
+  "website": "https://solsticelink.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.88
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 1,
+      "costUsd": 1.1
+    },
+    {
+      "id": "t3",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 1,
+      "costUsd": 0.88
+    },
+    {
+      "id": "t4",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 11.64
+    }
+  ]
+}

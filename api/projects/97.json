@@ -1,0 +1,49 @@
+{
+  "id": 97,
+  "name": "Lyra Protocol",
+  "ticker": "LYRS",
+  "category": "Infra",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 1.36,
+  "estReward": 270,
+  "dropChance": 78,
+  "fundingM": 20,
+  "deadline": "2027-04-23",
+  "startedAt": "2026-12-13",
+  "kycRequired": true,
+  "followers": 342000,
+  "description": "Lyra Protocol builds infrastructure for Berachain: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Dragonfly",
+    "a16z crypto",
+    "Polychain"
+  ],
+  "website": "https://lyraprotocol.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 0.64
+    },
+    {
+      "id": "t2",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 2,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0.48
+    }
+  ]
+}

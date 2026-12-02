@@ -1,0 +1,54 @@
+{
+  "id": 90,
+  "name": "Blitz Portal",
+  "ticker": "BLIH",
+  "category": "Bridge",
+  "chainId": "ton",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 9.72,
+  "estReward": 400,
+  "dropChance": 44,
+  "fundingM": 25,
+  "deadline": "2027-05-27",
+  "startedAt": "2026-12-07",
+  "kycRequired": true,
+  "followers": 430000,
+  "description": "Blitz Portal moves tokens between TON and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Multicoin",
+    "Hashed"
+  ],
+  "website": "https://blitzportal.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 9.48
+    },
+    {
+      "id": "t2",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 2,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t4",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.08
+    }
+  ]
+}

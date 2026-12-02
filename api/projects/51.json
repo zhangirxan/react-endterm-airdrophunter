@@ -1,0 +1,56 @@
+{
+  "id": 51,
+  "name": "Magma Oracle",
+  "ticker": "MAGM",
+  "category": "Infra",
+  "chainId": "linea",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 3.42,
+  "estReward": 710,
+  "dropChance": 71,
+  "fundingM": 50,
+  "deadline": "2027-02-02",
+  "startedAt": "2026-05-02",
+  "kycRequired": false,
+  "followers": 689000,
+  "description": "Magma Oracle builds infrastructure for Linea: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "a16z crypto",
+    "Polychain",
+    "Dragonfly"
+  ],
+  "website": "https://magmaoracle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 1.8
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t3",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 3,
+      "costUsd": 0.54
+    },
+    {
+      "id": "t4",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 2,
+      "costUsd": 0.36
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 13,
+  "name": "Nebula Oracle",
+  "ticker": "NEBU",
+  "category": "Infra",
+  "chainId": "arbitrum",
+  "stage": "points",
+  "status": "ended",
+  "difficulty": 1,
+  "estCost": 3.25,
+  "estReward": 760,
+  "dropChance": 57,
+  "fundingM": 75,
+  "deadline": "2026-11-04",
+  "startedAt": "2026-07-12",
+  "kycRequired": false,
+  "followers": 28000,
+  "description": "Nebula Oracle builds infrastructure for Arbitrum: nodes, data and developer tools. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Hashed",
+    "Paradigm",
+    "Pantera"
+  ],
+  "website": "https://nebulaoracle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 2,
+      "costUsd": 0.75
+    },
+    {
+      "id": "t2",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 2,
+      "costUsd": 1.5
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 1
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 125,
+  "name": "Altyn Node",
+  "ticker": "ALTX",
+  "category": "Infra",
+  "chainId": "ton",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0,
+  "estReward": 1090,
+  "dropChance": 90,
+  "fundingM": 120,
+  "deadline": "2027-01-30",
+  "startedAt": "2026-08-05",
+  "kycRequired": false,
+  "followers": 318000,
+  "description": "Altyn Node builds infrastructure for TON: nodes, data and developer tools. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "a16z crypto",
+    "Dragonfly",
+    "Multicoin"
+  ],
+  "website": "https://altynnode.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 18,
+  "name": "Pixel Pass",
+  "ticker": "PIXE",
+  "category": "Wallet",
+  "chainId": "monad",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0.65,
+  "estReward": 240,
+  "dropChance": 18,
+  "fundingM": 0,
+  "deadline": "2027-06-01",
+  "startedAt": "2026-12-17",
+  "kycRequired": false,
+  "followers": 681000,
+  "description": "Pixel Pass is a smart wallet for Monad with gasless transactions and social recovery. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [],
+  "website": "https://pixelpass.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 2,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t2",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 3,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t3",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 2,
+      "costUsd": 0.15
+    },
+    {
+      "id": "t4",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 2,
+      "costUsd": 0.1
+    }
+  ]
+}

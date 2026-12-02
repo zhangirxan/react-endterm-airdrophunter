@@ -1,0 +1,54 @@
+{
+  "id": 30,
+  "name": "Raven Wallet",
+  "ticker": "RAVE",
+  "category": "Wallet",
+  "chainId": "scroll",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 4.62,
+  "estReward": 480,
+  "dropChance": 64,
+  "fundingM": 50,
+  "deadline": "2027-07-13",
+  "startedAt": "2026-09-29",
+  "kycRequired": false,
+  "followers": 760000,
+  "description": "Raven Wallet is a smart wallet for Scroll with gasless transactions and social recovery. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Multicoin",
+    "Polychain"
+  ],
+  "website": "https://ravenwallet.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 3,
+      "costUsd": 0.66
+    },
+    {
+      "id": "t2",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 3,
+      "costUsd": 0.88
+    },
+    {
+      "id": "t3",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 2,
+      "costUsd": 0.44
+    },
+    {
+      "id": "t4",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 2,
+      "costUsd": 2.64
+    }
+  ]
+}

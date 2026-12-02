@@ -1,0 +1,46 @@
+{
+  "id": 20,
+  "name": "Willow Node",
+  "ticker": "WILL",
+  "category": "Infra",
+  "chainId": "ton",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0,
+  "estReward": 310,
+  "dropChance": 26,
+  "fundingM": 15,
+  "deadline": "2027-07-08",
+  "startedAt": "2026-12-25",
+  "kycRequired": false,
+  "followers": 684000,
+  "description": "Willow Node builds infrastructure for TON: nodes, data and developer tools. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Hashed"
+  ],
+  "website": "https://willownode.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

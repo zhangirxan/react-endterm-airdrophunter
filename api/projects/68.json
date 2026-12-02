@@ -1,0 +1,56 @@
+{
+  "id": 68,
+  "name": "Quartz Market",
+  "ticker": "QUAR",
+  "category": "NFT",
+  "chainId": "optimism",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 3.8,
+  "estReward": 420,
+  "dropChance": 60,
+  "fundingM": 33,
+  "deadline": "2027-03-02",
+  "startedAt": "2026-09-23",
+  "kycRequired": false,
+  "followers": 719000,
+  "description": "Quartz Market is an NFT marketplace on Optimism with zero listing fees for early users. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Coinbase Ventures",
+    "Dragonfly",
+    "Jump Crypto",
+    "Electric Capital"
+  ],
+  "website": "https://quartzmarket.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 1,
+      "costUsd": 1
+    },
+    {
+      "id": "t2",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 3,
+      "costUsd": 1.8
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 0.4
+    },
+    {
+      "id": "t4",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 2,
+      "costUsd": 0.6
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": 26,
+  "name": "Blitz Pass",
+  "ticker": "BLIT",
+  "category": "Wallet",
+  "chainId": "solana",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 0.6,
+  "estReward": 380,
+  "dropChance": 43,
+  "fundingM": 15,
+  "deadline": "2027-03-22",
+  "startedAt": "2026-06-07",
+  "kycRequired": true,
+  "followers": 885000,
+  "description": "Blitz Pass is a smart wallet for Solana with gasless transactions and social recovery. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Multicoin",
+    "Pantera"
+  ],
+  "website": "https://blitzpass.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 1,
+      "costUsd": 0.12
+    },
+    {
+      "id": "t2",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 3,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t3",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 2,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t4",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 2,
+      "costUsd": 0.1
+    },
+    {
+      "id": "t5",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 3,
+      "costUsd": 0.1
+    }
+  ]
+}

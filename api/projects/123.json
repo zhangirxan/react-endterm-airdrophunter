@@ -1,0 +1,63 @@
+{
+  "id": 123,
+  "name": "Altyn Arena",
+  "ticker": "ALTE",
+  "category": "Gaming",
+  "chainId": "starknet",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 10.85,
+  "estReward": 510,
+  "dropChance": 89,
+  "fundingM": 75,
+  "deadline": "2027-01-29",
+  "startedAt": "2026-06-05",
+  "kycRequired": true,
+  "followers": 653000,
+  "description": "Altyn Arena is an on-chain game on Starknet where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Hashed",
+    "Binance Labs",
+    "Framework"
+  ],
+  "website": "https://altynarena.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 2.1
+    },
+    {
+      "id": "t2",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 3,
+      "costUsd": 1.75
+    },
+    {
+      "id": "t3",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 2.8
+    },
+    {
+      "id": "t4",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 1,
+      "costUsd": 2.1
+    },
+    {
+      "id": "t5",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 4,
+      "costUsd": 2.1
+    }
+  ]
+}

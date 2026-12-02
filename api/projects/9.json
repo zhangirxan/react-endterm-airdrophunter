@@ -1,0 +1,47 @@
+{
+  "id": 9,
+  "name": "Gravity Node",
+  "ticker": "GRAQ",
+  "category": "Infra",
+  "chainId": "berachain",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 410,
+  "dropChance": 68,
+  "fundingM": 40,
+  "deadline": "2027-04-13",
+  "startedAt": "2027-01-05",
+  "kycRequired": false,
+  "followers": 457000,
+  "description": "Gravity Node builds infrastructure for Berachain: nodes, data and developer tools. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "a16z crypto"
+  ],
+  "website": "https://gravitynode.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 6,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0
+    }
+  ]
+}

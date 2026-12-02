@@ -1,0 +1,55 @@
+{
+  "id": 100,
+  "name": "Talon Arena",
+  "ticker": "TALH",
+  "category": "Gaming",
+  "chainId": "ethereum",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 96.6,
+  "estReward": 430,
+  "dropChance": 59,
+  "fundingM": 20,
+  "deadline": "2027-05-16",
+  "startedAt": "2026-09-05",
+  "kycRequired": false,
+  "followers": 258000,
+  "description": "Talon Arena is an on-chain game on Ethereum where items and heroes belong to the players. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Framework",
+    "Jump Crypto",
+    "Paradigm"
+  ],
+  "website": "https://talonarena.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 4,
+      "costUsd": 25.2
+    },
+    {
+      "id": "t2",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 1,
+      "costUsd": 16.8
+    },
+    {
+      "id": "t3",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 2,
+      "costUsd": 42
+    },
+    {
+      "id": "t4",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 1,
+      "costUsd": 12.6
+    }
+  ]
+}

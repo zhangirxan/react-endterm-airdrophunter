@@ -1,0 +1,51 @@
+{
+  "id": 108,
+  "name": "Glyph Keys",
+  "ticker": "GLYO",
+  "category": "Wallet",
+  "chainId": "starknet",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 0,
+  "estReward": 100,
+  "dropChance": 49,
+  "fundingM": 0,
+  "deadline": "2027-02-15",
+  "startedAt": "2026-11-07",
+  "kycRequired": false,
+  "followers": 366000,
+  "description": "Glyph Keys is a smart wallet for Starknet with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://glyphkeys.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 3,
+      "costUsd": 0
+    }
+  ]
+}

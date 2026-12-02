@@ -1,0 +1,47 @@
+{
+  "id": 17,
+  "name": "Unity Gallery",
+  "ticker": "UNIG",
+  "category": "NFT",
+  "chainId": "starknet",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 5.25,
+  "estReward": 290,
+  "dropChance": 38,
+  "fundingM": 5,
+  "deadline": "2027-03-30",
+  "startedAt": "2026-11-20",
+  "kycRequired": false,
+  "followers": 385000,
+  "description": "Unity Gallery is an NFT marketplace on Starknet with zero listing fees for early users. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "OKX Ventures",
+    "Paradigm"
+  ],
+  "website": "https://unitygallery.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 2,
+      "costUsd": 1.4
+    },
+    {
+      "id": "t2",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 2.1
+    },
+    {
+      "id": "t3",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 1,
+      "costUsd": 1.75
+    }
+  ]
+}

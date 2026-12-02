@@ -1,0 +1,47 @@
+{
+  "id": 88,
+  "name": "Kraken Swap",
+  "ticker": "KRAK",
+  "category": "DeFi",
+  "chainId": "berachain",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 7.24,
+  "estReward": 340,
+  "dropChance": 47,
+  "fundingM": 33,
+  "deadline": "2027-02-21",
+  "startedAt": "2026-05-07",
+  "kycRequired": false,
+  "followers": 782000,
+  "description": "Kraken Swap is an exchange layer on Berachain that wants to make trading cheaper for small wallets. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "Paradigm"
+  ],
+  "website": "https://krakenswap.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 12,
+      "costUsd": 6.28
+    },
+    {
+      "id": "t2",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 6,
+      "costUsd": 0.64
+    },
+    {
+      "id": "t3",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 2,
+      "costUsd": 0.32
+    }
+  ]
+}

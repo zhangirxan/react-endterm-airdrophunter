@@ -1,0 +1,60 @@
+{
+  "id": 28,
+  "name": "Juno Lend",
+  "ticker": "JUNO",
+  "category": "DeFi",
+  "chainId": "solana",
+  "stage": "mainnet",
+  "status": "ended",
+  "difficulty": 5,
+  "estCost": 18.86,
+  "estReward": 260,
+  "dropChance": 59,
+  "fundingM": 3.5,
+  "deadline": "2026-09-30",
+  "startedAt": "2025-12-09",
+  "kycRequired": false,
+  "followers": 93000,
+  "description": "Juno Lend is an exchange layer on Solana that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "a16z crypto"
+  ],
+  "website": "https://junolend.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 1,
+      "costUsd": 0.1
+    },
+    {
+      "id": "t2",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 8.16
+    },
+    {
+      "id": "t3",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 2,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t4",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 3,
+      "costUsd": 0.12
+    },
+    {
+      "id": "t5",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 8,
+      "costUsd": 10.24
+    }
+  ]
+}

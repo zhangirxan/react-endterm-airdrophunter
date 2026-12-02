@@ -1,0 +1,51 @@
+{
+  "id": 127,
+  "name": "Lyra Vault",
+  "ticker": "LYRP",
+  "category": "DeFi",
+  "chainId": "scroll",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 130,
+  "dropChance": 37,
+  "fundingM": 0,
+  "deadline": "2027-06-30",
+  "startedAt": "2026-09-10",
+  "kycRequired": false,
+  "followers": 257000,
+  "description": "Lyra Vault is an exchange layer on Scroll that wants to make trading cheaper for small wallets. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://lyravault.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

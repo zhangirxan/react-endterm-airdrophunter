@@ -1,0 +1,48 @@
+{
+  "id": 80,
+  "name": "Iris Relay",
+  "ticker": "IRIS",
+  "category": "Bridge",
+  "chainId": "linea",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 2.52,
+  "estReward": 980,
+  "dropChance": 76,
+  "fundingM": 120,
+  "deadline": "2027-07-08",
+  "startedAt": "2027-03-17",
+  "kycRequired": false,
+  "followers": 464000,
+  "description": "Iris Relay moves tokens between Linea and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "a16z crypto",
+    "Pantera"
+  ],
+  "website": "https://irisrelay.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 3,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 1,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 1.08
+    }
+  ]
+}

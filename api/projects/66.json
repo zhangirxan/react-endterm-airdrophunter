@@ -1,0 +1,46 @@
+{
+  "id": 66,
+  "name": "Onyx Swap",
+  "ticker": "ONYV",
+  "category": "DeFi",
+  "chainId": "solana",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 7.26,
+  "estReward": 410,
+  "dropChance": 59,
+  "fundingM": 33,
+  "deadline": "2027-05-18",
+  "startedAt": "2027-02-27",
+  "kycRequired": false,
+  "followers": 642000,
+  "description": "Onyx Swap is an exchange layer on Solana that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures"
+  ],
+  "website": "https://onyxswap.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 3,
+      "costUsd": 0.06
+    },
+    {
+      "id": "t2",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 7.12
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0.08
+    }
+  ]
+}

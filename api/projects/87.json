@@ -1,0 +1,61 @@
+{
+  "id": 87,
+  "name": "Rune Keys",
+  "ticker": "RUNK",
+  "category": "Wallet",
+  "chainId": "scroll",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 0,
+  "estReward": 240,
+  "dropChance": 34,
+  "fundingM": 5,
+  "deadline": "2027-04-22",
+  "startedAt": "2026-12-05",
+  "kycRequired": false,
+  "followers": 418000,
+  "description": "Rune Keys is a smart wallet for Scroll with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "OKX Ventures",
+    "Multicoin"
+  ],
+  "website": "https://runekeys.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t5",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

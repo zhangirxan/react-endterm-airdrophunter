@@ -1,0 +1,56 @@
+{
+  "id": 98,
+  "name": "Tidal Lend",
+  "ticker": "TIDP",
+  "category": "DeFi",
+  "chainId": "zksync",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0,
+  "estReward": 310,
+  "dropChance": 70,
+  "fundingM": 12,
+  "deadline": "2027-04-25",
+  "startedAt": "2026-08-20",
+  "kycRequired": false,
+  "followers": 298000,
+  "description": "Tidal Lend is an exchange layer on zkSync Era that wants to make trading cheaper for small wallets. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures",
+    "OKX Ventures",
+    "Paradigm",
+    "Multicoin"
+  ],
+  "website": "https://tidallend.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 6,
+      "costUsd": 0
+    }
+  ]
+}

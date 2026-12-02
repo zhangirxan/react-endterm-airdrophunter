@@ -1,0 +1,46 @@
+{
+  "id": 36,
+  "name": "Ember Portal",
+  "ticker": "EMBE",
+  "category": "Bridge",
+  "chainId": "starknet",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 4.9,
+  "estReward": 270,
+  "dropChance": 35,
+  "fundingM": 15,
+  "deadline": "2027-03-13",
+  "startedAt": "2026-10-05",
+  "kycRequired": true,
+  "followers": 509000,
+  "description": "Ember Portal moves tokens between Starknet and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "a16z crypto"
+  ],
+  "website": "https://emberportal.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 1,
+      "costUsd": 2.1
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 3,
+      "costUsd": 1.75
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 3,
+      "costUsd": 1.05
+    }
+  ]
+}

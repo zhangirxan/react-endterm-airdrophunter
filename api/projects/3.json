@@ -1,0 +1,62 @@
+{
+  "id": 3,
+  "name": "Unity Legends",
+  "ticker": "UNIT",
+  "category": "Gaming",
+  "chainId": "arbitrum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 7.75,
+  "estReward": 690,
+  "dropChance": 63,
+  "fundingM": 50,
+  "deadline": "2027-06-21",
+  "startedAt": "2026-09-24",
+  "kycRequired": false,
+  "followers": 861000,
+  "description": "Unity Legends is an on-chain game on Arbitrum where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures",
+    "Binance Labs",
+    "Polychain"
+  ],
+  "website": "https://unitylegends.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 1.5
+    },
+    {
+      "id": "t2",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 2,
+      "costUsd": 1.5
+    },
+    {
+      "id": "t3",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 2,
+      "costUsd": 1.25
+    },
+    {
+      "id": "t4",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 6,
+      "costUsd": 2.5
+    },
+    {
+      "id": "t5",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 2,
+      "costUsd": 1
+    }
+  ]
+}

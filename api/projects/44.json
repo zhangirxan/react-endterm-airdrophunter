@@ -1,0 +1,56 @@
+{
+  "id": 44,
+  "name": "Yeti Quest",
+  "ticker": "YETI",
+  "category": "Gaming",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 2.88,
+  "estReward": 1000,
+  "dropChance": 87,
+  "fundingM": 120,
+  "deadline": "2027-06-23",
+  "startedAt": "2027-02-21",
+  "kycRequired": false,
+  "followers": 467000,
+  "description": "Yeti Quest is an on-chain game on Base where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Framework",
+    "Delphi Ventures",
+    "Dragonfly",
+    "Pantera"
+  ],
+  "website": "https://yetiquest.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 3,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t2",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 2,
+      "costUsd": 0.96
+    },
+    {
+      "id": "t3",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 1,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t4",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 0.96
+    }
+  ]
+}

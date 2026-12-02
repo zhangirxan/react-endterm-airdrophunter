@@ -1,0 +1,53 @@
+{
+  "id": 65,
+  "name": "Drift Lend",
+  "ticker": "DRIF",
+  "category": "DeFi",
+  "chainId": "optimism",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 310,
+  "dropChance": 64,
+  "fundingM": 20,
+  "deadline": "2027-03-26",
+  "startedAt": "2026-08-08",
+  "kycRequired": false,
+  "followers": 148000,
+  "description": "Drift Lend is an exchange layer on Optimism that wants to make trading cheaper for small wallets. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Paradigm"
+  ],
+  "website": "https://driftlend.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 6,
+      "costUsd": 0
+    }
+  ]
+}

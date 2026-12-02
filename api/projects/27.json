@@ -1,0 +1,54 @@
+{
+  "id": 27,
+  "name": "Nimbus Realms",
+  "ticker": "NIMB",
+  "category": "Gaming",
+  "chainId": "monad",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 1.5,
+  "estReward": 460,
+  "dropChance": 62,
+  "fundingM": 20,
+  "deadline": "2027-06-21",
+  "startedAt": "2026-12-13",
+  "kycRequired": false,
+  "followers": 499000,
+  "description": "Nimbus Realms is an on-chain game on Monad where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Dragonfly",
+    "Jump Crypto"
+  ],
+  "website": "https://nimbusrealms.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 6,
+      "costUsd": 0.5
+    },
+    {
+      "id": "t2",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 2,
+      "costUsd": 0.3
+    },
+    {
+      "id": "t3",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 3,
+      "costUsd": 0.1
+    },
+    {
+      "id": "t4",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 2,
+      "costUsd": 0.6
+    }
+  ]
+}

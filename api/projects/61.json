@@ -1,0 +1,61 @@
+{
+  "id": 61,
+  "name": "Willow Quest",
+  "ticker": "WILR",
+  "category": "Gaming",
+  "chainId": "solana",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0.76,
+  "estReward": 430,
+  "dropChance": 36,
+  "fundingM": 25,
+  "deadline": "2027-06-23",
+  "startedAt": "2027-01-18",
+  "kycRequired": false,
+  "followers": 865000,
+  "description": "Willow Quest is an on-chain game on Solana where items and heroes belong to the players. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Electric Capital"
+  ],
+  "website": "https://willowquest.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 2,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t2",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t3",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 0.16
+    },
+    {
+      "id": "t4",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 2,
+      "costUsd": 0.12
+    },
+    {
+      "id": "t5",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 6,
+      "costUsd": 0.2
+    }
+  ]
+}

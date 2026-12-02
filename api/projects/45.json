@@ -1,0 +1,53 @@
+{
+  "id": 45,
+  "name": "Rune Circle",
+  "ticker": "RUNE",
+  "category": "Social",
+  "chainId": "ton",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0.76,
+  "estReward": 440,
+  "dropChance": 60,
+  "fundingM": 25,
+  "deadline": "2027-02-11",
+  "startedAt": "2026-12-12",
+  "kycRequired": false,
+  "followers": 399000,
+  "description": "Rune Circle is a social network on TON where posts and followers are owned by the user. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures"
+  ],
+  "website": "https://runecircle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 2,
+      "costUsd": 0.12
+    },
+    {
+      "id": "t2",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 1,
+      "costUsd": 0.16
+    },
+    {
+      "id": "t3",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 4,
+      "costUsd": 0.32
+    },
+    {
+      "id": "t4",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 1,
+      "costUsd": 0.16
+    }
+  ]
+}

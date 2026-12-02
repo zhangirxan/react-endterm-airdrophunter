@@ -1,0 +1,47 @@
+{
+  "id": 82,
+  "name": "Yeti Labs",
+  "ticker": "YETM",
+  "category": "Infra",
+  "chainId": "solana",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0.26,
+  "estReward": 730,
+  "dropChance": 95,
+  "fundingM": 120,
+  "deadline": "2027-03-05",
+  "startedAt": "2026-11-09",
+  "kycRequired": true,
+  "followers": 148000,
+  "description": "Yeti Labs builds infrastructure for Solana: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Coinbase Ventures",
+    "Hashed"
+  ],
+  "website": "https://yetilabs.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 3,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t3",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0.1
+    }
+  ]
+}

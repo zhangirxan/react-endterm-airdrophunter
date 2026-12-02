@@ -1,0 +1,44 @@
+{
+  "id": 83,
+  "name": "Xeno Market",
+  "ticker": "XENF",
+  "category": "NFT",
+  "chainId": "linea",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 0,
+  "estReward": 80,
+  "dropChance": 16,
+  "fundingM": 0,
+  "deadline": "2027-03-01",
+  "startedAt": "2026-10-18",
+  "kycRequired": false,
+  "followers": 840000,
+  "description": "Xeno Market is an NFT marketplace on Linea with zero listing fees for early users. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://xenomarket.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 6,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 1,
+      "costUsd": 0
+    }
+  ]
+}

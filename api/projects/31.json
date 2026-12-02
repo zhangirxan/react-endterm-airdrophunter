@@ -1,0 +1,46 @@
+{
+  "id": 31,
+  "name": "Warp Market",
+  "ticker": "WARP",
+  "category": "NFT",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 2.28,
+  "estReward": 1610,
+  "dropChance": 90,
+  "fundingM": 120,
+  "deadline": "2027-06-17",
+  "startedAt": "2027-01-10",
+  "kycRequired": false,
+  "followers": 481000,
+  "description": "Warp Market is an NFT marketplace on Base with zero listing fees for early users. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Dragonfly"
+  ],
+  "website": "https://warpmarket.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 6,
+      "costUsd": 1.08
+    },
+    {
+      "id": "t2",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 2,
+      "costUsd": 0.48
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 1,
+      "costUsd": 0.72
+    }
+  ]
+}

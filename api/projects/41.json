@@ -1,0 +1,48 @@
+{
+  "id": 41,
+  "name": "Warp Link",
+  "ticker": "WARE",
+  "category": "Bridge",
+  "chainId": "optimism",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 6.2,
+  "estReward": 700,
+  "dropChance": 68,
+  "fundingM": 100,
+  "deadline": "2027-03-12",
+  "startedAt": "2026-12-12",
+  "kycRequired": false,
+  "followers": 438000,
+  "description": "Warp Link moves tokens between Optimism and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Dragonfly",
+    "OKX Ventures",
+    "Coinbase Ventures"
+  ],
+  "website": "https://warplink.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 4.2
+    },
+    {
+      "id": "t2",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 1,
+      "costUsd": 1.2
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.8
+    }
+  ]
+}

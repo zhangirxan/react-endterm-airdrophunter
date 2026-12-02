@@ -1,0 +1,55 @@
+{
+  "id": 129,
+  "name": "Pulse Keys",
+  "ticker": "PULS",
+  "category": "Wallet",
+  "chainId": "optimism",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 3.6,
+  "estReward": 170,
+  "dropChance": 65,
+  "fundingM": 2,
+  "deadline": "2027-07-18",
+  "startedAt": "2027-01-14",
+  "kycRequired": false,
+  "followers": 405000,
+  "description": "Pulse Keys is a smart wallet for Optimism with gasless transactions and social recovery. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Framework",
+    "Dragonfly",
+    "OKX Ventures"
+  ],
+  "website": "https://pulsekeys.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 3,
+      "costUsd": 1
+    },
+    {
+      "id": "t2",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 2,
+      "costUsd": 1
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 2,
+      "costUsd": 1
+    },
+    {
+      "id": "t4",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 3,
+      "costUsd": 0.6
+    }
+  ]
+}

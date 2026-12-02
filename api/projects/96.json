@@ -1,0 +1,54 @@
+{
+  "id": 96,
+  "name": "Tidal Circle",
+  "ticker": "TIDG",
+  "category": "Social",
+  "chainId": "base",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0,
+  "estReward": 200,
+  "dropChance": 41,
+  "fundingM": 2,
+  "deadline": "2027-06-11",
+  "startedAt": "2026-09-08",
+  "kycRequired": true,
+  "followers": 605000,
+  "description": "Tidal Circle is a social network on Base where posts and followers are owned by the user. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "OKX Ventures",
+    "Paradigm"
+  ],
+  "website": "https://tidalcircle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 6,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 1,
+      "costUsd": 0
+    }
+  ]
+}

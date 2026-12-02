@@ -1,0 +1,44 @@
+{
+  "id": 128,
+  "name": "Lyra Oracle",
+  "ticker": "LYRX",
+  "category": "Infra",
+  "chainId": "monad",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0.7,
+  "estReward": 170,
+  "dropChance": 48,
+  "fundingM": 0,
+  "deadline": "2026-12-27",
+  "startedAt": "2026-04-27",
+  "kycRequired": false,
+  "followers": 222000,
+  "description": "Lyra Oracle builds infrastructure for Monad: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [],
+  "website": "https://lyraoracle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 0.4
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t3",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 2,
+      "costUsd": 0.1
+    }
+  ]
+}

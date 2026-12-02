@@ -1,0 +1,49 @@
+{
+  "id": 104,
+  "name": "Solstice Labs",
+  "ticker": "SOLP",
+  "category": "Infra",
+  "chainId": "linea",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 160,
+  "dropChance": 48,
+  "fundingM": 2,
+  "deadline": "2027-03-02",
+  "startedAt": "2026-10-23",
+  "kycRequired": false,
+  "followers": 410000,
+  "description": "Solstice Labs builds infrastructure for Linea: nodes, data and developer tools. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "a16z crypto",
+    "Framework",
+    "Pantera"
+  ],
+  "website": "https://solsticelabs.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0
+    }
+  ]
+}

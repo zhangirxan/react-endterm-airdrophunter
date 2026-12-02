@@ -1,0 +1,47 @@
+{
+  "id": 25,
+  "name": "Willow Pass",
+  "ticker": "WILH",
+  "category": "Wallet",
+  "chainId": "arbitrum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 4.25,
+  "estReward": 1240,
+  "dropChance": 84,
+  "fundingM": 75,
+  "deadline": "2027-03-06",
+  "startedAt": "2026-10-25",
+  "kycRequired": false,
+  "followers": 403000,
+  "description": "Willow Pass is a smart wallet for Arbitrum with gasless transactions and social recovery. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "Multicoin"
+  ],
+  "website": "https://willowpass.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 6,
+      "costUsd": 2.5
+    },
+    {
+      "id": "t2",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 2,
+      "costUsd": 1.25
+    },
+    {
+      "id": "t3",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 2,
+      "costUsd": 0.5
+    }
+  ]
+}

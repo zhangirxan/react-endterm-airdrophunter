@@ -1,0 +1,49 @@
+{
+  "id": 14,
+  "name": "Umbra Node",
+  "ticker": "UMBR",
+  "category": "Infra",
+  "chainId": "monad",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0.7,
+  "estReward": 870,
+  "dropChance": 80,
+  "fundingM": 120,
+  "deadline": "2027-07-12",
+  "startedAt": "2027-02-16",
+  "kycRequired": false,
+  "followers": 531000,
+  "description": "Umbra Node builds infrastructure for Monad: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Delphi Ventures",
+    "Binance Labs",
+    "Jump Crypto"
+  ],
+  "website": "https://umbranode.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t2",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 2,
+      "costUsd": 0.25
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 1,
+      "costUsd": 0.25
+    }
+  ]
+}

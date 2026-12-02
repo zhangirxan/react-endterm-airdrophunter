@@ -1,0 +1,53 @@
+{
+  "id": 115,
+  "name": "Helix Portal",
+  "ticker": "HELP",
+  "category": "Bridge",
+  "chainId": "optimism",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 10.2,
+  "estReward": 340,
+  "dropChance": 42,
+  "fundingM": 12,
+  "deadline": "2026-12-17",
+  "startedAt": "2026-09-16",
+  "kycRequired": true,
+  "followers": 419000,
+  "description": "Helix Portal moves tokens between Optimism and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "a16z crypto"
+  ],
+  "website": "https://helixportal.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 3,
+      "costUsd": 0.6
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 1,
+      "costUsd": 1.2
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 1,
+      "costUsd": 0.8
+    },
+    {
+      "id": "t4",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 7.6
+    }
+  ]
+}

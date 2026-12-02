@@ -1,0 +1,56 @@
+{
+  "id": 35,
+  "name": "Zephyr Chat",
+  "ticker": "ZEPH",
+  "category": "Social",
+  "chainId": "starknet",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 4.2,
+  "estReward": 440,
+  "dropChance": 41,
+  "fundingM": 20,
+  "deadline": "2027-07-06",
+  "startedAt": "2026-12-14",
+  "kycRequired": false,
+  "followers": 86000,
+  "description": "Zephyr Chat is a social network on Starknet where posts and followers are owned by the user. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "a16z crypto",
+    "Pantera",
+    "Hashed",
+    "Framework"
+  ],
+  "website": "https://zephyrchat.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 3,
+      "costUsd": 1.05
+    },
+    {
+      "id": "t2",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 3,
+      "costUsd": 1.05
+    },
+    {
+      "id": "t3",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 4,
+      "costUsd": 1.4
+    },
+    {
+      "id": "t4",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 0.7
+    }
+  ]
+}

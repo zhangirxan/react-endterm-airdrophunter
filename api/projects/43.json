@@ -1,0 +1,51 @@
+{
+  "id": 43,
+  "name": "Mosaic Bridge",
+  "ticker": "MOSG",
+  "category": "Bridge",
+  "chainId": "monad",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 12.65,
+  "estReward": 140,
+  "dropChance": 25,
+  "fundingM": 0,
+  "deadline": "2027-06-30",
+  "startedAt": "2026-09-29",
+  "kycRequired": true,
+  "followers": 220000,
+  "description": "Mosaic Bridge moves tokens between Monad and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [],
+  "website": "https://mosaicbridge.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.25
+    },
+    {
+      "id": "t2",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 2,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 1,
+      "costUsd": 0.3
+    },
+    {
+      "id": "t4",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 9,
+      "costUsd": 11.9
+    }
+  ]
+}

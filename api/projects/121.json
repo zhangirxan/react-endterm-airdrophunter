@@ -1,0 +1,48 @@
+{
+  "id": 121,
+  "name": "Helix Wallet",
+  "ticker": "HELD",
+  "category": "Wallet",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 0.96,
+  "estReward": 400,
+  "dropChance": 55,
+  "fundingM": 33,
+  "deadline": "2027-01-16",
+  "startedAt": "2026-10-04",
+  "kycRequired": false,
+  "followers": 516000,
+  "description": "Helix Wallet is a smart wallet for Berachain with gasless transactions and social recovery. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Binance Labs",
+    "Jump Crypto",
+    "a16z crypto"
+  ],
+  "website": "https://helixwallet.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 1,
+      "costUsd": 0.32
+    },
+    {
+      "id": "t2",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 2,
+      "costUsd": 0.16
+    },
+    {
+      "id": "t3",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 6,
+      "costUsd": 0.48
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 71,
+  "name": "Gravity Arena",
+  "ticker": "GRAA",
+  "category": "Gaming",
+  "chainId": "linea",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 730,
+  "dropChance": 62,
+  "fundingM": 50,
+  "deadline": "2027-05-03",
+  "startedAt": "2026-08-12",
+  "kycRequired": false,
+  "followers": 409000,
+  "description": "Gravity Arena is an on-chain game on Linea where items and heroes belong to the players. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Binance Labs",
+    "Polychain",
+    "Coinbase Ventures"
+  ],
+  "website": "https://gravityarena.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 4,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 0
+    }
+  ]
+}

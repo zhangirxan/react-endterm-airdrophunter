@@ -1,0 +1,48 @@
+{
+  "id": 119,
+  "name": "Unity Chat",
+  "ticker": "UNIR",
+  "category": "Social",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "ended",
+  "difficulty": 2,
+  "estCost": 1.44,
+  "estReward": 160,
+  "dropChance": 63,
+  "fundingM": 3.5,
+  "deadline": "2026-11-15",
+  "startedAt": "2026-03-31",
+  "kycRequired": false,
+  "followers": 67000,
+  "description": "Unity Chat is a social network on Berachain where posts and followers are owned by the user. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Multicoin",
+    "Delphi Ventures",
+    "Binance Labs"
+  ],
+  "website": "https://unitychat.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 3,
+      "costUsd": 0.16
+    },
+    {
+      "id": "t2",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 4,
+      "costUsd": 0.96
+    },
+    {
+      "id": "t3",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 0.32
+    }
+  ]
+}
