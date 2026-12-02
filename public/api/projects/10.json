@@ -1,0 +1,60 @@
+{
+  "id": 10,
+  "name": "Zenith Lend",
+  "ticker": "ZENI",
+  "category": "DeFi",
+  "chainId": "solana",
+  "stage": "points",
+  "status": "ended",
+  "difficulty": 4,
+  "estCost": 12.6,
+  "estReward": 220,
+  "dropChance": 22,
+  "fundingM": 5,
+  "deadline": "2026-11-08",
+  "startedAt": "2026-02-05",
+  "kycRequired": false,
+  "followers": 33000,
+  "description": "Zenith Lend is an exchange layer on Solana that wants to make trading cheaper for small wallets. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "a16z crypto"
+  ],
+  "website": "https://zenithlend.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 3,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 4,
+      "costUsd": 4.16
+    },
+    {
+      "id": "t3",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 4,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t4",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 8.12
+    },
+    {
+      "id": "t5",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 2,
+      "costUsd": 0.04
+    }
+  ]
+}

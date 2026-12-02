@@ -1,0 +1,55 @@
+{
+  "id": 74,
+  "name": "Tengri Wallet",
+  "ticker": "TENO",
+  "category": "Wallet",
+  "chainId": "scroll",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 5.94,
+  "estReward": 560,
+  "dropChance": 74,
+  "fundingM": 50,
+  "deadline": "2027-04-08",
+  "startedAt": "2027-01-10",
+  "kycRequired": false,
+  "followers": 269000,
+  "description": "Tengri Wallet is a smart wallet for Scroll with gasless transactions and social recovery. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "Dragonfly",
+    "Binance Labs"
+  ],
+  "website": "https://tengriwallet.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 1,
+      "costUsd": 1.32
+    },
+    {
+      "id": "t2",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 2,
+      "costUsd": 2.2
+    },
+    {
+      "id": "t3",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 3,
+      "costUsd": 1.1
+    },
+    {
+      "id": "t4",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 2,
+      "costUsd": 1.32
+    }
+  ]
+}

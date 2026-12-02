@@ -1,0 +1,48 @@
+{
+  "id": 52,
+  "name": "Karma Portal",
+  "ticker": "KARP",
+  "category": "Bridge",
+  "chainId": "linea",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 7.6,
+  "estReward": 310,
+  "dropChance": 57,
+  "fundingM": 5,
+  "deadline": "2027-07-23",
+  "startedAt": "2027-04-18",
+  "kycRequired": false,
+  "followers": 335000,
+  "description": "Karma Portal moves tokens between Linea and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Coinbase Ventures",
+    "Framework",
+    "Binance Labs"
+  ],
+  "website": "https://karmaportal.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 2,
+      "costUsd": 0.54
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 9,
+      "costUsd": 6.16
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.9
+    }
+  ]
+}

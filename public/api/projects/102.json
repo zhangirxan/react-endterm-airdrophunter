@@ -1,0 +1,47 @@
+{
+  "id": 102,
+  "name": "Mosaic Market",
+  "ticker": "MOSD",
+  "category": "NFT",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 1.44,
+  "estReward": 310,
+  "dropChance": 55,
+  "fundingM": 25,
+  "deadline": "2027-02-07",
+  "startedAt": "2026-08-02",
+  "kycRequired": true,
+  "followers": 770000,
+  "description": "Mosaic Market is an NFT marketplace on Berachain with zero listing fees for early users. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Jump Crypto",
+    "Polychain"
+  ],
+  "website": "https://mosaicmarket.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 1,
+      "costUsd": 0.4
+    },
+    {
+      "id": "t2",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 3,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 0.32
+    }
+  ]
+}

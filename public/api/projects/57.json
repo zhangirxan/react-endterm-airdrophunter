@@ -1,0 +1,48 @@
+{
+  "id": 57,
+  "name": "Pixel Node",
+  "ticker": "PIXD",
+  "category": "Infra",
+  "chainId": "monad",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 1,
+  "estReward": 190,
+  "dropChance": 64,
+  "fundingM": 2,
+  "deadline": "2027-03-01",
+  "startedAt": "2026-10-13",
+  "kycRequired": false,
+  "followers": 716000,
+  "description": "Pixel Node builds infrastructure for Monad: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "OKX Ventures",
+    "Binance Labs",
+    "Delphi Ventures"
+  ],
+  "website": "https://pixelnode.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 1,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t2",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 1,
+      "costUsd": 0.3
+    },
+    {
+      "id": "t3",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 0.5
+    }
+  ]
+}

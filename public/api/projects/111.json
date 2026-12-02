@@ -1,0 +1,54 @@
+{
+  "id": 111,
+  "name": "Vela Wallet",
+  "ticker": "VELM",
+  "category": "Wallet",
+  "chainId": "base",
+  "stage": "testnet",
+  "status": "ended",
+  "difficulty": 1,
+  "estCost": 0,
+  "estReward": 130,
+  "dropChance": 38,
+  "fundingM": 5,
+  "deadline": "2026-09-09",
+  "startedAt": "2026-04-18",
+  "kycRequired": false,
+  "followers": 759000,
+  "description": "Vela Wallet is a smart wallet for Base with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "a16z crypto"
+  ],
+  "website": "https://velawallet.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 6,
+      "costUsd": 0
+    }
+  ]
+}

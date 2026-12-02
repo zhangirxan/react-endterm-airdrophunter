@@ -1,0 +1,55 @@
+{
+  "id": 70,
+  "name": "Steppe Portal",
+  "ticker": "STEP",
+  "category": "Bridge",
+  "chainId": "monad",
+  "stage": "points",
+  "status": "ended",
+  "difficulty": 5,
+  "estCost": 5.3,
+  "estReward": 230,
+  "dropChance": 44,
+  "fundingM": 5,
+  "deadline": "2026-10-18",
+  "startedAt": "2026-03-20",
+  "kycRequired": false,
+  "followers": 747000,
+  "description": "Steppe Portal moves tokens between Monad and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Binance Labs",
+    "Hashed",
+    "Dragonfly"
+  ],
+  "website": "https://steppeportal.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.1
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 4.9
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.15
+    },
+    {
+      "id": "t4",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 3,
+      "costUsd": 0.15
+    }
+  ]
+}

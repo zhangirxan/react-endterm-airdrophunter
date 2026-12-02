@@ -1,0 +1,49 @@
+{
+  "id": 46,
+  "name": "Kite Social",
+  "ticker": "KITE",
+  "category": "Social",
+  "chainId": "starknet",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0,
+  "estReward": 350,
+  "dropChance": 72,
+  "fundingM": 8,
+  "deadline": "2027-05-29",
+  "startedAt": "2027-02-13",
+  "kycRequired": false,
+  "followers": 710000,
+  "description": "Kite Social is a social network on Starknet where posts and followers are owned by the user. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Dragonfly",
+    "Coinbase Ventures",
+    "Polychain",
+    "Delphi Ventures"
+  ],
+  "website": "https://kitesocial.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 6,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

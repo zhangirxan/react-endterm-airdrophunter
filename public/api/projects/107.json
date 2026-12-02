@@ -1,0 +1,46 @@
+{
+  "id": 107,
+  "name": "Karma Protocol",
+  "ticker": "KARJ",
+  "category": "Infra",
+  "chainId": "base",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 2.16,
+  "estReward": 240,
+  "dropChance": 33,
+  "fundingM": 8,
+  "deadline": "2027-02-06",
+  "startedAt": "2026-10-03",
+  "kycRequired": false,
+  "followers": 738000,
+  "description": "Karma Protocol builds infrastructure for Base: nodes, data and developer tools. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Hashed"
+  ],
+  "website": "https://karmaprotocol.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0.36
+    },
+    {
+      "id": "t2",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 3,
+      "costUsd": 0.36
+    },
+    {
+      "id": "t3",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 6,
+      "costUsd": 1.44
+    }
+  ]
+}

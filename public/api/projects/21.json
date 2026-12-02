@@ -1,0 +1,58 @@
+{
+  "id": 21,
+  "name": "Tidal Arena",
+  "ticker": "TIDA",
+  "category": "Gaming",
+  "chainId": "solana",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0.8,
+  "estReward": 230,
+  "dropChance": 39,
+  "fundingM": 0,
+  "deadline": "2027-04-08",
+  "startedAt": "2026-08-11",
+  "kycRequired": false,
+  "followers": 403000,
+  "description": "Tidal Arena is an on-chain game on Solana where items and heroes belong to the players. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [],
+  "website": "https://tidalarena.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 6,
+      "costUsd": 0.16
+    },
+    {
+      "id": "t2",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 3,
+      "costUsd": 0.06
+    },
+    {
+      "id": "t3",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t4",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t5",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 2,
+      "costUsd": 0.1
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 113,
+  "name": "Iris Pass",
+  "ticker": "IRIQ",
+  "category": "Wallet",
+  "chainId": "monad",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 90,
+  "dropChance": 26,
+  "fundingM": 0,
+  "deadline": "2027-02-05",
+  "startedAt": "2026-06-09",
+  "kycRequired": false,
+  "followers": 825000,
+  "description": "Iris Pass is a smart wallet for Monad with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://irispass.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 4,
+      "costUsd": 0
+    }
+  ]
+}

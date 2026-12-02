@@ -1,0 +1,49 @@
+{
+  "id": 120,
+  "name": "Oasis Lend",
+  "ticker": "OASW",
+  "category": "DeFi",
+  "chainId": "arbitrum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 10.25,
+  "estReward": 160,
+  "dropChance": 49,
+  "fundingM": 12,
+  "deadline": "2027-05-22",
+  "startedAt": "2026-11-02",
+  "kycRequired": false,
+  "followers": 54000,
+  "description": "Oasis Lend is an exchange layer on Arbitrum that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Dragonfly",
+    "a16z crypto",
+    "Paradigm",
+    "Multicoin"
+  ],
+  "website": "https://oasislend.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 8.5
+    },
+    {
+      "id": "t2",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0.75
+    },
+    {
+      "id": "t3",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 2,
+      "costUsd": 1
+    }
+  ]
+}

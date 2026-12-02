@@ -1,0 +1,47 @@
+{
+  "id": 72,
+  "name": "Gravity Gallery",
+  "ticker": "GRAN",
+  "category": "NFT",
+  "chainId": "ton",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 0,
+  "estReward": 200,
+  "dropChance": 58,
+  "fundingM": 8,
+  "deadline": "2027-05-02",
+  "startedAt": "2026-11-23",
+  "kycRequired": false,
+  "followers": 547000,
+  "description": "Gravity Gallery is an NFT marketplace on TON with zero listing fees for early users. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "OKX Ventures",
+    "Pantera"
+  ],
+  "website": "https://gravitygallery.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 6,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 126,
+  "name": "Nebula Legends",
+  "ticker": "NEBL",
+  "category": "Gaming",
+  "chainId": "solana",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0.36,
+  "estReward": 950,
+  "dropChance": 64,
+  "fundingM": 120,
+  "deadline": "2027-02-10",
+  "startedAt": "2026-10-14",
+  "kycRequired": true,
+  "followers": 450000,
+  "description": "Nebula Legends is an on-chain game on Solana where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Framework",
+    "Hashed"
+  ],
+  "website": "https://nebulalegends.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 2,
+      "costUsd": 0.04
+    },
+    {
+      "id": "t2",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 0.12
+    },
+    {
+      "id": "t3",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 2,
+      "costUsd": 0.2
+    }
+  ]
+}

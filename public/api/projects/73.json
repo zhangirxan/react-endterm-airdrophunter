@@ -1,0 +1,53 @@
+{
+  "id": 73,
+  "name": "Zephyr Gallery",
+  "ticker": "ZEPB",
+  "category": "NFT",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 2.64,
+  "estReward": 500,
+  "dropChance": 44,
+  "fundingM": 15,
+  "deadline": "2027-02-20",
+  "startedAt": "2026-07-15",
+  "kycRequired": false,
+  "followers": 607000,
+  "description": "Zephyr Gallery is an NFT marketplace on Base with zero listing fees for early users. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Coinbase Ventures"
+  ],
+  "website": "https://zephyrgallery.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 0.48
+    },
+    {
+      "id": "t2",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 9,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t3",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 1,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t4",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 2,
+      "costUsd": 0.72
+    }
+  ]
+}

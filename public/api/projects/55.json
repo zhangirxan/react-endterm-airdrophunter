@@ -1,0 +1,61 @@
+{
+  "id": 55,
+  "name": "Atlas Wallet",
+  "ticker": "ATLA",
+  "category": "Wallet",
+  "chainId": "monad",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0,
+  "estReward": 1030,
+  "dropChance": 50,
+  "fundingM": 75,
+  "deadline": "2027-04-21",
+  "startedAt": "2026-12-04",
+  "kycRequired": false,
+  "followers": 640000,
+  "description": "Atlas Wallet is a smart wallet for Monad with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Electric Capital",
+    "Polychain"
+  ],
+  "website": "https://atlaswallet.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t5",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 4,
+      "costUsd": 0
+    }
+  ]
+}

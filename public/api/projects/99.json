@@ -1,0 +1,54 @@
+{
+  "id": 99,
+  "name": "Oasis Social",
+  "ticker": "OASP",
+  "category": "Social",
+  "chainId": "starknet",
+  "stage": "mainnet",
+  "status": "ended",
+  "difficulty": 1,
+  "estCost": 6.65,
+  "estReward": 230,
+  "dropChance": 50,
+  "fundingM": 12,
+  "deadline": "2026-08-15",
+  "startedAt": "2025-11-07",
+  "kycRequired": true,
+  "followers": 120000,
+  "description": "Oasis Social is a social network on Starknet where posts and followers are owned by the user. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Hashed",
+    "Pantera"
+  ],
+  "website": "https://oasissocial.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 4,
+      "costUsd": 2.8
+    },
+    {
+      "id": "t2",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 1,
+      "costUsd": 0.7
+    },
+    {
+      "id": "t3",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 1,
+      "costUsd": 1.75
+    },
+    {
+      "id": "t4",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 1.4
+    }
+  ]
+}

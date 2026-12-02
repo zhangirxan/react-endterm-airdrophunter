@@ -1,0 +1,49 @@
+{
+  "id": 118,
+  "name": "Iris Chat",
+  "ticker": "IRIP",
+  "category": "Social",
+  "chainId": "starknet",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 6.3,
+  "estReward": 1060,
+  "dropChance": 89,
+  "fundingM": 100,
+  "deadline": "2027-03-18",
+  "startedAt": "2026-05-25",
+  "kycRequired": false,
+  "followers": 516000,
+  "description": "Iris Chat is a social network on Starknet where posts and followers are owned by the user. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Pantera",
+    "Electric Capital",
+    "Coinbase Ventures"
+  ],
+  "website": "https://irischat.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 1.05
+    },
+    {
+      "id": "t2",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 2,
+      "costUsd": 1.75
+    },
+    {
+      "id": "t3",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 6,
+      "costUsd": 3.5
+    }
+  ]
+}

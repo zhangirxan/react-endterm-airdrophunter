@@ -1,0 +1,56 @@
+{
+  "id": 124,
+  "name": "Drift Bridge",
+  "ticker": "DRIA",
+  "category": "Bridge",
+  "chainId": "zksync",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 16.1,
+  "estReward": 180,
+  "dropChance": 52,
+  "fundingM": 8,
+  "deadline": "2027-06-19",
+  "startedAt": "2027-04-16",
+  "kycRequired": false,
+  "followers": 502000,
+  "description": "Drift Bridge moves tokens between zkSync Era and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "a16z crypto",
+    "Jump Crypto",
+    "Polychain"
+  ],
+  "website": "https://driftbridge.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 2,
+      "costUsd": 1.8
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 3,
+      "costUsd": 1.2
+    },
+    {
+      "id": "t3",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 11.6
+    },
+    {
+      "id": "t4",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 3,
+      "costUsd": 1.5
+    }
+  ]
+}

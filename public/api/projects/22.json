@@ -1,0 +1,54 @@
+{
+  "id": 22,
+  "name": "Ion Bridge",
+  "ticker": "IONB",
+  "category": "Bridge",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 13.88,
+  "estReward": 430,
+  "dropChance": 71,
+  "fundingM": 50,
+  "deadline": "2027-07-02",
+  "startedAt": "2027-03-20",
+  "kycRequired": false,
+  "followers": 503000,
+  "description": "Ion Bridge moves tokens between Base and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures",
+    "Dragonfly"
+  ],
+  "website": "https://ionbridge.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 6,
+      "costUsd": 12.8
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.36
+    },
+    {
+      "id": "t3",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.48
+    },
+    {
+      "id": "t4",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 3,
+      "costUsd": 0.24
+    }
+  ]
+}

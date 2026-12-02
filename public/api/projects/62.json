@@ -1,0 +1,53 @@
+{
+  "id": 62,
+  "name": "Talon Labs",
+  "ticker": "TALO",
+  "category": "Infra",
+  "chainId": "ton",
+  "stage": "mainnet",
+  "status": "ended",
+  "difficulty": 4,
+  "estCost": 0.76,
+  "estReward": 390,
+  "dropChance": 29,
+  "fundingM": 15,
+  "deadline": "2026-09-11",
+  "startedAt": "2026-03-15",
+  "kycRequired": true,
+  "followers": 407000,
+  "description": "Talon Labs builds infrastructure for TON: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "a16z crypto"
+  ],
+  "website": "https://talonlabs.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 2,
+      "costUsd": 0.08
+    },
+    {
+      "id": "t2",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 3,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t4",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 0.24
+    }
+  ]
+}

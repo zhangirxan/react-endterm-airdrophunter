@@ -1,0 +1,60 @@
+{
+  "id": 94,
+  "name": "Glyph Arena",
+  "ticker": "GLYP",
+  "category": "Gaming",
+  "chainId": "ethereum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 113.4,
+  "estReward": 680,
+  "dropChance": 54,
+  "fundingM": 75,
+  "deadline": "2027-03-23",
+  "startedAt": "2026-12-16",
+  "kycRequired": false,
+  "followers": 745000,
+  "description": "Glyph Arena is an on-chain game on Ethereum where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Polychain"
+  ],
+  "website": "https://glypharena.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 4,
+      "costUsd": 25.2
+    },
+    {
+      "id": "t2",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 25.2
+    },
+    {
+      "id": "t3",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 2,
+      "costUsd": 21
+    },
+    {
+      "id": "t4",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 1,
+      "costUsd": 8.4
+    },
+    {
+      "id": "t5",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 6,
+      "costUsd": 33.6
+    }
+  ]
+}

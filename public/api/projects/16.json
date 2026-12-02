@@ -1,0 +1,55 @@
+{
+  "id": 16,
+  "name": "Orbit Protocol",
+  "ticker": "ORBI",
+  "category": "Infra",
+  "chainId": "linea",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 250,
+  "dropChance": 48,
+  "fundingM": 8,
+  "deadline": "2027-03-17",
+  "startedAt": "2026-08-05",
+  "kycRequired": false,
+  "followers": 539000,
+  "description": "Orbit Protocol builds infrastructure for Linea: nodes, data and developer tools. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures",
+    "Binance Labs",
+    "Polychain"
+  ],
+  "website": "https://orbitprotocol.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 1,
+      "costUsd": 0
+    }
+  ]
+}

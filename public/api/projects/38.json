@@ -1,0 +1,51 @@
+{
+  "id": 38,
+  "name": "Onyx Social",
+  "ticker": "ONYN",
+  "category": "Social",
+  "chainId": "berachain",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 1.6,
+  "estReward": 170,
+  "dropChance": 43,
+  "fundingM": 0,
+  "deadline": "2027-03-14",
+  "startedAt": "2026-12-13",
+  "kycRequired": true,
+  "followers": 211000,
+  "description": "Onyx Social is a social network on Berachain where posts and followers are owned by the user. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [],
+  "website": "https://onyxsocial.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 3,
+      "costUsd": 0.24
+    },
+    {
+      "id": "t2",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 4,
+      "costUsd": 0.64
+    },
+    {
+      "id": "t3",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 3,
+      "costUsd": 0.32
+    },
+    {
+      "id": "t4",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 3,
+      "costUsd": 0.4
+    }
+  ]
+}

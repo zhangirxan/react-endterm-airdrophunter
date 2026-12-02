@@ -1,0 +1,53 @@
+{
+  "id": 122,
+  "name": "Altyn DEX",
+  "ticker": "ALTU",
+  "category": "DeFi",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 5,
+  "estCost": 8.92,
+  "estReward": 1430,
+  "dropChance": 64,
+  "fundingM": 120,
+  "deadline": "2027-05-23",
+  "startedAt": "2026-12-19",
+  "kycRequired": true,
+  "followers": 144000,
+  "description": "Altyn DEX is an exchange layer on Berachain that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Jump Crypto"
+  ],
+  "website": "https://altyndex.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 7.64
+    },
+    {
+      "id": "t2",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0.16
+    },
+    {
+      "id": "t3",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 4,
+      "costUsd": 0.8
+    },
+    {
+      "id": "t4",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 2,
+      "costUsd": 0.32
+    }
+  ]
+}

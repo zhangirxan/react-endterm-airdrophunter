@@ -1,0 +1,51 @@
+{
+  "id": 39,
+  "name": "Orbit Mint",
+  "ticker": "ORBM",
+  "category": "NFT",
+  "chainId": "base",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 0,
+  "estReward": 80,
+  "dropChance": 20,
+  "fundingM": 0,
+  "deadline": "2027-03-23",
+  "startedAt": "2026-08-04",
+  "kycRequired": true,
+  "followers": 559000,
+  "description": "Orbit Mint is an NFT marketplace on Base with zero listing fees for early users. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [],
+  "website": "https://orbitmint.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 3,
+      "costUsd": 0
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": 19,
+  "name": "Helix Chat",
+  "ticker": "HELI",
+  "category": "Social",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 1.68,
+  "estReward": 170,
+  "dropChance": 47,
+  "fundingM": 12,
+  "deadline": "2027-05-10",
+  "startedAt": "2027-01-23",
+  "kycRequired": false,
+  "followers": 143000,
+  "description": "Helix Chat is a social network on Berachain where posts and followers are owned by the user. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Pantera",
+    "Binance Labs",
+    "Framework"
+  ],
+  "website": "https://helixchat.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 2,
+      "costUsd": 0.4
+    },
+    {
+      "id": "t2",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 6,
+      "costUsd": 0.8
+    },
+    {
+      "id": "t3",
+      "type": "tip",
+      "title": "Tip another creator",
+      "txCount": 2,
+      "costUsd": 0.32
+    },
+    {
+      "id": "t4",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 1,
+      "costUsd": 0.16
+    }
+  ]
+}

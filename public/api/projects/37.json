@@ -1,0 +1,56 @@
+{
+  "id": 37,
+  "name": "Nomad Realms",
+  "ticker": "NOMP",
+  "category": "Gaming",
+  "chainId": "arbitrum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 6.5,
+  "estReward": 170,
+  "dropChance": 59,
+  "fundingM": 3.5,
+  "deadline": "2027-02-28",
+  "startedAt": "2026-08-14",
+  "kycRequired": false,
+  "followers": 645000,
+  "description": "Nomad Realms is an on-chain game on Arbitrum where items and heroes belong to the players. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Binance Labs",
+    "Coinbase Ventures",
+    "Dragonfly",
+    "Multicoin"
+  ],
+  "website": "https://nomadrealms.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 3
+    },
+    {
+      "id": "t2",
+      "type": "craft",
+      "title": "Craft an item on-chain",
+      "txCount": 2,
+      "costUsd": 1.5
+    },
+    {
+      "id": "t3",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 3,
+      "costUsd": 1.25
+    },
+    {
+      "id": "t4",
+      "type": "mint",
+      "title": "Mint a starter hero",
+      "txCount": 1,
+      "costUsd": 0.75
+    }
+  ]
+}

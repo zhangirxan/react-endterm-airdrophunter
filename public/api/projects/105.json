@@ -1,0 +1,55 @@
+{
+  "id": 105,
+  "name": "Kite Protocol",
+  "ticker": "KITO",
+  "category": "Infra",
+  "chainId": "ethereum",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 100.8,
+  "estReward": 280,
+  "dropChance": 66,
+  "fundingM": 12,
+  "deadline": "2027-05-12",
+  "startedAt": "2027-01-20",
+  "kycRequired": true,
+  "followers": 309000,
+  "description": "Kite Protocol builds infrastructure for Ethereum: nodes, data and developer tools. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "Pantera",
+    "a16z crypto"
+  ],
+  "website": "https://kiteprotocol.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 42
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 1,
+      "costUsd": 16.8
+    },
+    {
+      "id": "t3",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 21
+    },
+    {
+      "id": "t4",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 2,
+      "costUsd": 21
+    }
+  ]
+}

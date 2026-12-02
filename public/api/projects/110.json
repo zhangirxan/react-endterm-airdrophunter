@@ -1,0 +1,56 @@
+{
+  "id": 110,
+  "name": "Kraken Gallery",
+  "ticker": "KRAE",
+  "category": "NFT",
+  "chainId": "starknet",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 7,
+  "estReward": 580,
+  "dropChance": 64,
+  "fundingM": 75,
+  "deadline": "2027-01-10",
+  "startedAt": "2026-10-10",
+  "kycRequired": true,
+  "followers": 552000,
+  "description": "Kraken Gallery is an NFT marketplace on Starknet with zero listing fees for early users. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Jump Crypto",
+    "Paradigm",
+    "a16z crypto",
+    "Dragonfly"
+  ],
+  "website": "https://krakengallery.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 1,
+      "costUsd": 0.7
+    },
+    {
+      "id": "t2",
+      "type": "buy",
+      "title": "Buy any NFT on the marketplace",
+      "txCount": 2,
+      "costUsd": 1.05
+    },
+    {
+      "id": "t3",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 6,
+      "costUsd": 3.15
+    },
+    {
+      "id": "t4",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 1,
+      "costUsd": 2.1
+    }
+  ]
+}

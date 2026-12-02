@@ -1,0 +1,48 @@
+{
+  "id": 92,
+  "name": "Talon Mint",
+  "ticker": "TALU",
+  "category": "NFT",
+  "chainId": "zksync",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 6.9,
+  "estReward": 1730,
+  "dropChance": 90,
+  "fundingM": 120,
+  "deadline": "2027-02-18",
+  "startedAt": "2026-05-04",
+  "kycRequired": false,
+  "followers": 680000,
+  "description": "Talon Mint is an NFT marketplace on zkSync Era with zero listing fees for early users. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "Framework",
+    "a16z crypto"
+  ],
+  "website": "https://talonmint.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "collect",
+      "title": "Collect 3 different collections",
+      "txCount": 6,
+      "costUsd": 3.6
+    },
+    {
+      "id": "t2",
+      "type": "mint",
+      "title": "Mint the free genesis NFT",
+      "txCount": 2,
+      "costUsd": 1.8
+    },
+    {
+      "id": "t3",
+      "type": "list",
+      "title": "List an NFT for sale",
+      "txCount": 2,
+      "costUsd": 1.5
+    }
+  ]
+}

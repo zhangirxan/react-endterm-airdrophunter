@@ -1,0 +1,46 @@
+{
+  "id": 8,
+  "name": "Xeno Bridge",
+  "ticker": "XENO",
+  "category": "Bridge",
+  "chainId": "monad",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 7.05,
+  "estReward": 150,
+  "dropChance": 52,
+  "fundingM": 5,
+  "deadline": "2027-07-19",
+  "startedAt": "2027-02-10",
+  "kycRequired": true,
+  "followers": 691000,
+  "description": "Xeno Bridge moves tokens between Monad and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Multicoin"
+  ],
+  "website": "https://xenobridge.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 3,
+      "costUsd": 6.75
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 1,
+      "costUsd": 0.2
+    },
+    {
+      "id": "t3",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 3,
+      "costUsd": 0.1
+    }
+  ]
+}

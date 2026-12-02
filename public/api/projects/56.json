@@ -1,0 +1,47 @@
+{
+  "id": 56,
+  "name": "Tengri Chat",
+  "ticker": "TENG",
+  "category": "Social",
+  "chainId": "arbitrum",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 1,
+  "estCost": 0,
+  "estReward": 130,
+  "dropChance": 28,
+  "fundingM": 5,
+  "deadline": "2027-07-09",
+  "startedAt": "2027-04-23",
+  "kycRequired": false,
+  "followers": 832000,
+  "description": "Tengri Chat is a social network on Arbitrum where posts and followers are owned by the user. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Coinbase Ventures",
+    "Delphi Ventures"
+  ],
+  "website": "https://tengrichat.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "profile",
+      "title": "Create an on-chain profile",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "follow",
+      "title": "Follow 10 accounts",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "post",
+      "title": "Publish 5 posts",
+      "txCount": 6,
+      "costUsd": 0
+    }
+  ]
+}

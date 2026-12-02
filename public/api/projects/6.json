@@ -1,0 +1,49 @@
+{
+  "id": 6,
+  "name": "Unity Node",
+  "ticker": "UNIH",
+  "category": "Infra",
+  "chainId": "ethereum",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 130,
+  "dropChance": 50,
+  "fundingM": 2,
+  "deadline": "2027-06-14",
+  "startedAt": "2026-11-18",
+  "kycRequired": false,
+  "followers": 363000,
+  "description": "Unity Node builds infrastructure for Ethereum: nodes, data and developer tools. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Polychain",
+    "Pantera",
+    "Framework",
+    "Jump Crypto"
+  ],
+  "website": "https://unitynode.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

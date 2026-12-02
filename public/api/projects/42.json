@@ -1,0 +1,54 @@
+{
+  "id": 42,
+  "name": "Quasar Portal",
+  "ticker": "QUAS",
+  "category": "Bridge",
+  "chainId": "linea",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 12.78,
+  "estReward": 190,
+  "dropChance": 31,
+  "fundingM": 2,
+  "deadline": "2027-06-11",
+  "startedAt": "2027-03-08",
+  "kycRequired": false,
+  "followers": 128000,
+  "description": "Quasar Portal moves tokens between Linea and other networks in under a minute. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Binance Labs",
+    "Polychain"
+  ],
+  "website": "https://quasarportal.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "bridge",
+      "title": "Bridge funds from Ethereum",
+      "txCount": 2,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t2",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 9,
+      "costUsd": 10.08
+    },
+    {
+      "id": "t3",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 2,
+      "costUsd": 0.9
+    },
+    {
+      "id": "t4",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 1.08
+    }
+  ]
+}

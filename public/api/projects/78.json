@@ -1,0 +1,47 @@
+{
+  "id": 78,
+  "name": "Steppe Swap",
+  "ticker": "STET",
+  "category": "DeFi",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 12.4,
+  "estReward": 200,
+  "dropChance": 27,
+  "fundingM": 8,
+  "deadline": "2027-04-10",
+  "startedAt": "2026-12-09",
+  "kycRequired": false,
+  "followers": 209000,
+  "description": "Steppe Swap is an exchange layer on Base that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Delphi Ventures",
+    "Coinbase Ventures"
+  ],
+  "website": "https://steppeswap.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "lend",
+      "title": "Supply an asset and borrow against it",
+      "txCount": 4,
+      "costUsd": 1.2
+    },
+    {
+      "id": "t2",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 10.72
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Make a swap of any two tokens",
+      "txCount": 2,
+      "costUsd": 0.48
+    }
+  ]
+}

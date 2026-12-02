@@ -1,0 +1,49 @@
+{
+  "id": 29,
+  "name": "Ion Wallet",
+  "ticker": "IONW",
+  "category": "Wallet",
+  "chainId": "optimism",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 0,
+  "estReward": 230,
+  "dropChance": 67,
+  "fundingM": 33,
+  "deadline": "2027-06-30",
+  "startedAt": "2027-04-16",
+  "kycRequired": false,
+  "followers": 290000,
+  "description": "Ion Wallet is a smart wallet for Optimism with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Pantera",
+    "a16z crypto",
+    "Hashed",
+    "Multicoin"
+  ],
+  "website": "https://ionwallet.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 2,
+      "costUsd": 0
+    }
+  ]
+}

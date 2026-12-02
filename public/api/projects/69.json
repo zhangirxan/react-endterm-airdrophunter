@@ -1,0 +1,47 @@
+{
+  "id": 69,
+  "name": "Loom Quest",
+  "ticker": "LOOM",
+  "category": "Gaming",
+  "chainId": "optimism",
+  "stage": "points",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 3,
+  "estReward": 110,
+  "dropChance": 55,
+  "fundingM": 2,
+  "deadline": "2027-07-09",
+  "startedAt": "2027-03-29",
+  "kycRequired": false,
+  "followers": 53000,
+  "description": "Loom Quest is an on-chain game on Optimism where items and heroes belong to the players. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Dragonfly",
+    "Pantera"
+  ],
+  "website": "https://loomquest.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "play",
+      "title": "Finish the tutorial quest",
+      "txCount": 2,
+      "costUsd": 0.6
+    },
+    {
+      "id": "t2",
+      "type": "play",
+      "title": "Win 5 matches",
+      "txCount": 4,
+      "costUsd": 1.6
+    },
+    {
+      "id": "t3",
+      "type": "guild",
+      "title": "Join a guild and complete a raid",
+      "txCount": 4,
+      "costUsd": 0.8
+    }
+  ]
+}

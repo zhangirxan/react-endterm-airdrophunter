@@ -1,0 +1,48 @@
+{
+  "id": 112,
+  "name": "Cobalt Bridge",
+  "ticker": "COBJ",
+  "category": "Bridge",
+  "chainId": "solana",
+  "stage": "points",
+  "status": "ended",
+  "difficulty": 1,
+  "estCost": 8.44,
+  "estReward": 240,
+  "dropChance": 54,
+  "fundingM": 33,
+  "deadline": "2026-10-06",
+  "startedAt": "2026-05-20",
+  "kycRequired": false,
+  "followers": 713000,
+  "description": "Cobalt Bridge moves tokens between Solana and other networks in under a minute. The team runs a points program — points are expected to convert into tokens. The project has no token yet.",
+  "backers": [
+    "Pantera",
+    "Multicoin",
+    "OKX Ventures"
+  ],
+  "website": "https://cobaltbridge.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Bridge in 3 different months",
+      "txCount": 3,
+      "costUsd": 8.3
+    },
+    {
+      "id": "t2",
+      "type": "bridge",
+      "title": "Bridge back to another network",
+      "txCount": 2,
+      "costUsd": 0.06
+    },
+    {
+      "id": "t3",
+      "type": "message",
+      "title": "Send a cross-chain message",
+      "txCount": 2,
+      "costUsd": 0.08
+    }
+  ]
+}

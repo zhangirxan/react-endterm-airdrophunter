@@ -1,0 +1,47 @@
+{
+  "id": 33,
+  "name": "Karma Oracle",
+  "ticker": "KARM",
+  "category": "Infra",
+  "chainId": "ethereum",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 2,
+  "estCost": 79.8,
+  "estReward": 490,
+  "dropChance": 75,
+  "fundingM": 50,
+  "deadline": "2027-07-15",
+  "startedAt": "2026-10-15",
+  "kycRequired": false,
+  "followers": 551000,
+  "description": "Karma Oracle builds infrastructure for Ethereum: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "a16z crypto"
+  ],
+  "website": "https://karmaoracle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 33.6
+    },
+    {
+      "id": "t2",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 2,
+      "costUsd": 25.2
+    },
+    {
+      "id": "t3",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 1,
+      "costUsd": 21
+    }
+  ]
+}

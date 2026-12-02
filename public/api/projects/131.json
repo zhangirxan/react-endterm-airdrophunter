@@ -1,0 +1,47 @@
+{
+  "id": 131,
+  "name": "Fable Yield",
+  "ticker": "FABH",
+  "category": "DeFi",
+  "chainId": "berachain",
+  "stage": "mainnet",
+  "status": "active",
+  "difficulty": 3,
+  "estCost": 13.84,
+  "estReward": 670,
+  "dropChance": 70,
+  "fundingM": 40,
+  "deadline": "2027-04-20",
+  "startedAt": "2026-09-21",
+  "kycRequired": false,
+  "followers": 12000,
+  "description": "Fable Yield is an exchange layer on Berachain that wants to make trading cheaper for small wallets. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Binance Labs",
+    "Delphi Ventures"
+  ],
+  "website": "https://fableyield.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "volume",
+      "title": "Reach $500 total trading volume",
+      "txCount": 8,
+      "costUsd": 7.64
+    },
+    {
+      "id": "t2",
+      "type": "stake",
+      "title": "Stake LP tokens for 7 days",
+      "txCount": 3,
+      "costUsd": 0.4
+    },
+    {
+      "id": "t3",
+      "type": "liquidity",
+      "title": "Add liquidity to a pool",
+      "txCount": 4,
+      "costUsd": 5.8
+    }
+  ]
+}

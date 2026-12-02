@@ -1,0 +1,63 @@
+{
+  "id": 60,
+  "name": "Mosaic Keys",
+  "ticker": "MOSW",
+  "category": "Wallet",
+  "chainId": "optimism",
+  "stage": "testnet",
+  "status": "active",
+  "difficulty": 4,
+  "estCost": 0,
+  "estReward": 970,
+  "dropChance": 73,
+  "fundingM": 120,
+  "deadline": "2027-01-09",
+  "startedAt": "2026-11-05",
+  "kycRequired": false,
+  "followers": 415000,
+  "description": "Mosaic Keys is a smart wallet for Optimism with gasless transactions and social recovery. The product is still on testnet, so tasks cost almost nothing except time. The project has no token yet.",
+  "backers": [
+    "Pantera",
+    "Framework",
+    "Dragonfly",
+    "Hashed"
+  ],
+  "website": "https://mosaickeys.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "create",
+      "title": "Create a smart wallet",
+      "txCount": 3,
+      "costUsd": 0
+    },
+    {
+      "id": "t2",
+      "type": "recover",
+      "title": "Set up social recovery",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t3",
+      "type": "swap",
+      "title": "Swap inside the wallet",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t4",
+      "type": "refer",
+      "title": "Invite 2 friends",
+      "txCount": 2,
+      "costUsd": 0
+    },
+    {
+      "id": "t5",
+      "type": "card",
+      "title": "Make a payment with the wallet card",
+      "txCount": 6,
+      "costUsd": 0
+    }
+  ]
+}

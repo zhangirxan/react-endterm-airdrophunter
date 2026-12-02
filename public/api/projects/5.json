@@ -1,0 +1,55 @@
+{
+  "id": 5,
+  "name": "Solstice Oracle",
+  "ticker": "SOLS",
+  "category": "Infra",
+  "chainId": "base",
+  "stage": "mainnet",
+  "status": "ended",
+  "difficulty": 2,
+  "estCost": 3.24,
+  "estReward": 410,
+  "dropChance": 50,
+  "fundingM": 50,
+  "deadline": "2026-11-05",
+  "startedAt": "2026-02-17",
+  "kycRequired": false,
+  "followers": 477000,
+  "description": "Solstice Oracle builds infrastructure for Base: nodes, data and developer tools. The product is live on mainnet and the team has hinted at rewarding active users. The project has no token yet.",
+  "backers": [
+    "Paradigm",
+    "a16z crypto",
+    "Hashed"
+  ],
+  "website": "https://solsticeoracle.xyz",
+  "tasks": [
+    {
+      "id": "t1",
+      "type": "vote",
+      "title": "Vote in a test governance proposal",
+      "txCount": 1,
+      "costUsd": 0.72
+    },
+    {
+      "id": "t2",
+      "type": "node",
+      "title": "Run a light node for 2 weeks",
+      "txCount": 4,
+      "costUsd": 1.44
+    },
+    {
+      "id": "t3",
+      "type": "faucet",
+      "title": "Claim testnet tokens from the faucet",
+      "txCount": 3,
+      "costUsd": 0.6
+    },
+    {
+      "id": "t4",
+      "type": "deploy",
+      "title": "Deploy a test contract",
+      "txCount": 1,
+      "costUsd": 0.48
+    }
+  ]
+}
