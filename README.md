@@ -2,7 +2,7 @@
 
 React end-term project — **Zhanggirkhan Askarbek, KBTU**.
 
-Live: https://zhangirxan.github.io/airdrop-hunter/
+Live: https://zhangirxan.github.io/react-endterm-airdrophunter/
 
 ## Project description
 
@@ -26,8 +26,8 @@ Most farmers track this in spreadsheets and never know if it paid off.
 ## Setup
 
 ```bash
-git clone https://github.com/zhangirxan/airdrop-hunter.git
-cd airdrop-hunter
+git clone https://github.com/zhangirxan/react-endterm-airdrophunter.git
+cd react-endterm-airdrophunter
 npm install
 cp .env.example .env.local   # fill in the Firebase keys
 npm run dev                  # http://localhost:5173
