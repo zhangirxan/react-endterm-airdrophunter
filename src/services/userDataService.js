@@ -16,6 +16,14 @@ import {
 } from 'firebase/firestore'
 import { db } from './firebase.js'
 
+// Firestore shows a change on the screen at once, but the promise waits for the server.
+// Offline we don't wait: the change is kept on the device and sent when the network is back.
+function write(promise) {
+  if (navigator.onLine) return promise
+  promise.catch(() => {})
+  return Promise.resolve()
+}
+
 const userCollection = (uid, name) => collection(db, 'users', uid, name)
 const userDoc = (uid, name, id) => doc(db, 'users', uid, name, String(id))
 
@@ -42,47 +50,52 @@ function walletFields(values) {
 }
 
 export function createWallet(uid, values) {
-  return addDoc(userCollection(uid, 'wallets'), {
-    ...walletFields(values),
-    createdAt: serverTimestamp(),
-    updatedAt: serverTimestamp(),
-  })
+  return write(
+    addDoc(userCollection(uid, 'wallets'), {
+      ...walletFields(values),
+      createdAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+    })
+  )
 }
 
 export function updateWallet(uid, id, values) {
-  return updateDoc(userDoc(uid, 'wallets', id), { ...walletFields(values), updatedAt: serverTimestamp() })
+  return write(updateDoc(userDoc(uid, 'wallets', id), { ...walletFields(values), updatedAt: serverTimestamp() }))
 }
 
 export function deleteWallet(uid, id) {
-  return deleteDoc(userDoc(uid, 'wallets', id))
+  return write(deleteDoc(userDoc(uid, 'wallets', id)))
 }
 
 // ---------- hunts ----------
 
-export function createHunt(uid, hunt) {
-  return addDoc(userCollection(uid, 'hunts'), { ...hunt, createdAt: serverTimestamp() })
+// the id is created on the device, so the page can open the new hunt even offline
+export async function createHunt(uid, hunt) {
+  const ref = doc(userCollection(uid, 'hunts'))
+  await write(setDoc(ref, { ...hunt, createdAt: serverTimestamp() }))
+  return ref.id
 }
 
 export function updateHunt(uid, id, changes) {
-  return updateDoc(userDoc(uid, 'hunts', id), changes)
+  return write(updateDoc(userDoc(uid, 'hunts', id), changes))
 }
 
 export function deleteHunt(uid, id) {
-  return deleteDoc(userDoc(uid, 'hunts', id))
+  return write(deleteDoc(userDoc(uid, 'hunts', id)))
 }
 
 // ---------- watchlist ----------
 
 export function saveWatchItem(uid, item) {
-  return setDoc(userDoc(uid, 'watchlist', item.projectId), { ...item, createdAt: item.createdAt || serverTimestamp() })
+  return write(setDoc(userDoc(uid, 'watchlist', item.projectId), { ...item, createdAt: item.createdAt || serverTimestamp() }))
 }
 
 export function updateWatchNote(uid, projectId, note) {
-  return updateDoc(userDoc(uid, 'watchlist', projectId), { note })
+  return write(updateDoc(userDoc(uid, 'watchlist', projectId), { note }))
 }
 
 export function removeWatchItem(uid, projectId) {
-  return deleteDoc(userDoc(uid, 'watchlist', projectId))
+  return write(deleteDoc(userDoc(uid, 'watchlist', projectId)))
 }
 
 // after login: what the guest saved locally is moved to the account

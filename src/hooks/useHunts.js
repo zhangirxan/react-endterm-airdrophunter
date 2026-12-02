@@ -22,8 +22,7 @@ export default function useHunts() {
       const problem = getStartError(project, walletId)
       if (problem) throw new Error(problem)
       const wallet = wallets.find((w) => w.id === walletId)
-      const ref = await createHunt(uid, buildHunt(project, wallet))
-      return ref.id
+      return createHunt(uid, buildHunt(project, wallet))
     },
     [uid, wallets, getStartError]
   )
